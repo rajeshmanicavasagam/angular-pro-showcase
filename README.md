@@ -40,9 +40,7 @@ dotnet run
 npm install
 npm start
 
-## Screenshots
-![Login](screenshots/login.png)
-![Cases](screenshots/cases.png)
+
 
 
 Notes
